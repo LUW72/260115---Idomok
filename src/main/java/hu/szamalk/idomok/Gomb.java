@@ -12,7 +12,8 @@ public class Gomb extends FaIdom
     @Override
     public double terfogat()
     {
-        return Math.PI * Math.pow(sugar, 2);
+        //return (4.0 / 3.0) * Math.PI * Math.pow(sugar, 3); --> kerekites javitasa
+        return Math.round((4.0 / 3.0) * Math.PI * Math.pow(sugar, 3) * 10.0) / 10.0;
     }
 
     @Override

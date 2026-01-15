@@ -64,7 +64,7 @@ public class FaIdomok
         return maxx;
     }
 
-    public ArrayList<FaIdom> getIdomok() { return idomok; }
+    public ArrayList<FaIdom> getIdomok() { return new ArrayList<>(idomok) ; }
 
     public void ujIdom(FaIdom ujIdom)
     {
