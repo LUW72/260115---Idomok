@@ -1,4 +1,4 @@
-package program;
+package hu.szamalk;
 
 public class Program
 {

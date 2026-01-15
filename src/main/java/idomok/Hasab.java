@@ -13,13 +13,11 @@ public class Hasab extends FaIdom
 
 
     @Override
-    public double terfogat()
-    {
-        return a*b * magassag;
-    }
+    public double terfogat() { return a*b * magassag; }
 
     @Override
-    public String toString() {
+    public String toString()
+    {
         return "Gomb{" +
                 "a=" + a +
                 ", b=" + b +

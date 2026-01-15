@@ -20,4 +20,9 @@ public class Gomb extends FaIdom
     {
         return "Gomb{" + "sugar=" + sugar + '}';
     }
+
+    public double getSugar()
+    {
+        return sugar;
+    }
 }

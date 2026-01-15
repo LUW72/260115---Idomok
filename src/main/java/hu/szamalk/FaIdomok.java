@@ -1,20 +1,19 @@
-package program;
+package hu.szamalk;
 
 import idomok.FaIdom;
 import idomok.Gomb;
 import idomok.Hasab;
 
 import java.util.ArrayList;
-import java.util.List;
+
 
 public class FaIdomok
 {
-    private List<FaIdom> idomok = new ArrayList<FaIdom>();
+    private ArrayList<FaIdom> idomok; //= new ArrayList<FaIdom>();
 
     public FaIdomok()
     {
-        idomok.add(new Gomb(2));
-        idomok.add(new Hasab(4, 2, 5));
+        this.idomok = new ArrayList<>();
     }
 
     public void run()
@@ -64,6 +63,13 @@ public class FaIdomok
                 maxx = faIdom;
 
         return maxx;
+    }
+
+    public ArrayList<FaIdom> getIdomok() { return idomok; }
+
+    public void ujIdom(FaIdom ujIdom)
+    {
+        this.idomok.add(ujIdom);
     }
 
 }

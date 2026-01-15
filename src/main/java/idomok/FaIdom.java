@@ -16,4 +16,9 @@ public abstract class FaIdom
     {
         return "FaIdom{fajsuly=" + fajsuly +" terfogat=" +terfogat() +"}";
     }
+
+    public static double getFajsuly()
+    {
+        return fajsuly;
+    }
 }
