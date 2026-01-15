@@ -1,8 +1,7 @@
 package hu.szamalk;
 
-import idomok.FaIdom;
-import idomok.Gomb;
-import idomok.Hasab;
+import hu.szamalk.idomok.FaIdom;
+import hu.szamalk.idomok.Gomb;
 
 import java.util.ArrayList;
 

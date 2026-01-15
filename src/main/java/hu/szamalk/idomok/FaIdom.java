@@ -1,4 +1,4 @@
-package idomok;
+package hu.szamalk.idomok;
 
 public abstract class FaIdom
 {

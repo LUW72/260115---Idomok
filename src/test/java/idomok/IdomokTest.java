@@ -1,5 +1,8 @@
 package idomok;
 
+import hu.szamalk.idomok.FaIdom;
+import hu.szamalk.idomok.Gomb;
+import hu.szamalk.idomok.Hasab;
 import org.junit.jupiter.api.Test;
 
 import java.lang.reflect.Method;
@@ -53,11 +56,11 @@ public class IdomokTest {
         assertEquals(0.8, idom.suly(), 0.01);
     }
 
-    //@Test
-//    void testHasabParamSorrend(){
-//        Hasab hasab = new Hasab(1,2,3);
-//        assertEquals(1, hasab.getA());
-//        assertEquals(2, hasab.getB());
-//        assertEquals(3, hasab.getM());
-//    }
+    @Test
+    void testHasabParamSorrend(){
+        Hasab hasab = new Hasab(1,2,3);
+        assertEquals(1, hasab.getA());
+        assertEquals(2, hasab.getB());
+        assertEquals(3, hasab.getM());
+    }
 }

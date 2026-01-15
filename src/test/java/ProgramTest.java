@@ -1,12 +1,12 @@
 
 
-import idomok.FaIdom;
-import idomok.Gomb;
-import idomok.Hasab;
+import hu.szamalk.FaIdomok;
+import hu.szamalk.idomok.FaIdom;
+import hu.szamalk.idomok.Gomb;
+import hu.szamalk.idomok.Hasab;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import hu.szamalk.FaIdomok;
 
 
 import java.util.ArrayList;
