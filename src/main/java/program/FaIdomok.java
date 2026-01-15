@@ -35,17 +35,35 @@ public class FaIdomok
 
     public double osszGombSuly()
     {
-        return 0.0;
+        double ossz = 0;
+
+        for (FaIdom faIdom : idomok)
+            if(faIdom instanceof Gomb)
+                ossz += faIdom.suly();
+
+        return ossz;
     }
 
     public FaIdom minV()
     {
-        return null;
+        FaIdom minn = idomok.get(0);
+
+        for (FaIdom faIdom : idomok)
+            if (faIdom.terfogat() < minn.terfogat())
+                minn = faIdom;
+
+        return minn;
     }
 
     public FaIdom maxV()
     {
-        return null;
+        FaIdom maxx = idomok.get(0);
+
+        for (FaIdom faIdom : idomok)
+            if (faIdom.terfogat() > maxx.terfogat())
+                maxx = faIdom;
+
+        return maxx;
     }
 
 }
